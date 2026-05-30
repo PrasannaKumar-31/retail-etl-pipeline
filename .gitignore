@@ -1,0 +1,14 @@
+venv/
+logs/
+
+**pycache**/
+*.pyc
+*.swp
+
+.env
+
+data/processed/
+data/rejected/
+
+.vscode/
+.idea/
